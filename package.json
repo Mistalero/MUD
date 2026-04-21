@@ -1,0 +1,28 @@
+{
+  "name": "p2p-mud",
+  "version": "1.0.0",
+  "description": "Decentralized P2P MUD game with procedural generation",
+  "type": "module",
+  "main": "src/client/index.js",
+  "scripts": {
+    "start": "node src/client/index.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": ["mud", "p2p", "decentralized", "crdt", "procedural"],
+  "license": "MIT",
+  "dependencies": {
+    "libp2p": "^1.0.0",
+    "@chainsafe/libp2p-gossipsub": "^1.0.0",
+    "@chainsafe/libp2p-noise": "^14.0.0",
+    "@chainsafe/libp2p-yamux": "^6.0.0",
+    "@multiformats/multiaddr": "^12.0.0",
+    "ipfs-core": "^0.18.0",
+    "automerge": "^2.0.0",
+    "tweetnacl": "^1.0.3",
+    "seedrandom": "^3.0.5",
+    "readline": "^1.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
